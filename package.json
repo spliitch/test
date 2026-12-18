@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lucide": "^1.94.0",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "build": "node build.cjs"
+  }
+}
